@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Bubblecom - Senior MarCom Manager a.i. | Ilse Verkuil</title>
+    <meta name="description" content="Senior MarCom expertise zonder gedoe. Ik pak je communicatie en marketing gewoon op. Persberichten, nieuwsbrieven, content, campagnes, PR. Vanaf dag 1 productief.">
+    <meta name="keywords" content="interim marcom, senior communicatie manager, interim PR, communicatie manager interim, content manager, nieuwsbrieven, persberichten">
+    <meta name="author" content="Ilse Verkuil">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://bubblecom.nl">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bubblecom.nl">
+    <meta property="og:title" content="Bubblecom - Senior MarCom Manager a.i.">
+    <meta property="og:description" content="15 jaar ervaring. Van Abellio tot Bidfood. Ik pak je communicatie en marketing gewoon op.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>💬</text></svg>">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #B8C5C9 0%, #A8B8BD 50%, #98AEBB 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        /* Bubble pattern background */
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(circle at 20% 30%, rgba(255,255,255,0.4) 0%, transparent 40%),
+                radial-gradient(circle at 80% 20%, rgba(255,255,255,0.3) 0%, transparent 30%),
+                radial-gradient(circle at 40% 70%, rgba(255,255,255,0.35) 0%, transparent 35%),
+                radial-gradient(circle at 90% 80%, rgba(255,255,255,0.3) 0%, transparent 25%),
+                radial-gradient(circle at 10% 90%, rgba(255,255,255,0.4) 0%, transparent 40%);
+            opacity: 0.8;
+            z-index: 0;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        /* Bubblecom huisstijl kleuren */
+        .text-teal { color: #2C5F5F; }
+        .bg-teal { background-color: #2C5F5F; }
+        .accent-taupe { color: #8B7355; }
+        .bg-accent-taupe { background-color: #8B7355; }
+        .hover-bg-accent-taupe-dark:hover { background-color: #6B5535; }
+        .text-navy { color: #2C5F5F; }
+        .bg-navy { background-color: #2C5F5F; }
+
+        .client-logo {
+            opacity: 0.8;
+            transition: all 0.3s ease;
+        }
+        .client-logo:hover {
+            transform: scale(1.05);
+            opacity: 1;
+        }
+        /* Button System */
+        .btn {
+            transition: all 0.3s ease;
+            font-weight: 700;
+            border-radius: 9999px;
+            display: inline-block;
+            text-align: center;
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+        .btn-primary {
+            background-color: #8B7355;
+            color: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .btn-primary:hover {
+            background-color: #6B5535;
+            transform: translateY(-2px);
+            box-shadow: 0 7px 14px rgba(0,0,0,0.15);
+        }
+        .btn-secondary {
+            background-color: #2C5F5F;
+            color: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .btn-secondary:hover {
+            background-color: #1B4B4B;
+            transform: translateY(-2px);
+            box-shadow: 0 7px 14px rgba(0,0,0,0.15);
+        }
+        .btn-outline {
+            background-color: transparent;
+            color: #8B7355;
+            border: 2px solid #8B7355;
+        }
+        .btn-outline:hover {
+            background-color: #8B7355;
+            color: white;
+            transform: translateY(-2px);
+        }
+        /* Bubble decorations */
+        .bubble {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .slide-in-left {
+            opacity: 0;
+            transform: translateX(-50px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .slide-in-left.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .slide-in-right {
+            opacity: 0;
+            transform: translateX(50px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .slide-in-right.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 50%;
+            background-color: #8B7355;
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        input:focus, textarea:focus, select:focus {
+            border-color: #8B7355 !important;
+            ring-color: #8B7355 !important;
+            box-shadow: 0 0 0 3px rgba(139, 115, 85, 0.1) !important;
+        }
+        #scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #8B7355, #6B5535);
+            z-index: 9999;
+            transition: width 0.1s ease;
+        }
+        #whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            z-index: 999;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        #whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+        }
+        @media (max-width: 768px) {
+            #whatsapp-float {
+                bottom: 20px;
+                right: 20px;
+                width: 56px;
+                height: 56px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress" style="width: 0%"></div>
+
+    <!-- Navigatiebalk -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="flex items-center">
+                <img src="images/bubblecom-logo-full.png" alt="Bubblecom - Marketing & Communicatie" class="h-20 md:h-24 w-auto">
+            </a>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#waarom" class="nav-link text-gray-600 hover:text-teal font-medium transition duration-300">Waarom Interim</a>
+                <a href="#aanpak" class="nav-link text-gray-600 hover:text-teal font-medium transition duration-300">Mijn Aanpak</a>
+                <a href="#ervaring" class="nav-link text-gray-600 hover:text-teal font-medium transition duration-300">Ervaring</a>
+                <a href="#contact" class="btn btn-primary py-2 px-6">Laten we Praten</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-navy focus:outline-none w-8 h-8 flex flex-col justify-center items-center">
+                    <span class="menu-line block w-6 h-0.5 bg-navy mb-1.5 transition-all duration-300"></span>
+                    <span class="menu-line block w-6 h-0.5 bg-navy mb-1.5 transition-all duration-300"></span>
+                    <span class="menu-line block w-6 h-0.5 bg-navy transition-all duration-300"></span>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobiel menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <a href="#waarom" class="block py-3 px-6 text-sm text-gray-700 hover:bg-gray-50 border-b mobile-menu-link">Waarom Interim</a>
+            <a href="#aanpak" class="block py-3 px-6 text-sm text-gray-700 hover:bg-gray-50 border-b mobile-menu-link">Mijn Aanpak</a>
+            <a href="#ervaring" class="block py-3 px-6 text-sm text-gray-700 hover:bg-gray-50 border-b mobile-menu-link">Ervaring</a>
+            <a href="#contact" class="block py-3 px-6 text-center btn btn-primary mobile-menu-link">Laten we Praten</a>
+        </div>
+    </header>
+
+    <!-- Hero Sectie -->
+    <section id="home" class="hero-bg py-24">
+        <div class="container mx-auto px-6 hero-content">
+            <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left slide-in-left">
+                    <h1 class="text-4xl md:text-5xl font-extrabold text-navy mb-4 leading-tight">Welkom bij Bubblecom</h1>
+                    <p class="text-lg md:text-xl text-gray-800 mb-4">Mijn wereld is er één van Merk, MarCom, Content, Socials en PR. Van intern tot extern. Van strategie tot en met de uitvoer.</p>
+                    <p class="text-lg md:text-xl text-gray-800 mb-4">Dat is niet nieuw. Nieuw is wel dat ik dit op freelance basis doe.</p>
+                    <div class="bg-white bg-opacity-80 backdrop-blur-sm p-4 rounded-lg inline-block mb-6 border-l-4 border-accent-taupe">
+                        <p class="text-base text-navy font-bold mb-2">Mijn aanpak:</p>
+                        <p class="text-base text-gray-800">Geen flauwekul of window dressing. Wel luisteren, doorvragen en samen snel tot de kern komen.</p>
+                        <p class="text-base text-gray-800 mt-2">Koffiedrinken? Leuk!</p>
+                    </div>
+                    <div>
+                        <a href="#contact" class="btn btn-primary py-3 px-8 text-base mr-3">Koffiedrinken?</a>
+                        <a href="#aanpak" class="btn btn-outline py-3 px-8 text-base">Mijn Aanpak</a>
+                    </div>
+                </div>
+                <div class="flex justify-center flex-col items-center slide-in-right">
+                    <div class="relative w-52 h-52 md:w-64 md:h-64 rounded-full border-4 border-accent-taupe shadow-2xl overflow-hidden bg-gray-100">
+                        <img src="https://via.placeholder.com/300x300/2C5F5F/FFFFFF?text=Ilse+Verkuil" alt="Ilse Verkuil - Interim Communicatie & Marketing Manager" class="w-full h-full object-cover" loading="eager">
+                    </div>
+                    <div class="text-center mt-6">
+                        <h2 class="text-2xl font-bold text-navy">Ilse Verkuil</h2>
+                        <p class="text-base text-gray-700 mt-1">Senior MarCom Manager a.i.</p>
+                        <div class="mt-3 bg-accent-taupe bg-opacity-10 backdrop-blur-sm border-2 border-accent-taupe rounded-lg px-4 py-3">
+                            <p class="text-lg font-bold text-navy">15 jaar ervaring</p>
+                            <p class="text-sm text-gray-700">Van Abellio tot Bidfood</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ervaring Sectie - Logos -->
+    <section id="klanten" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-8">
+                <h3 class="text-sm font-bold uppercase text-gray-500 tracking-wider mb-2">Werkervaring bij</h3>
+                <p class="text-xl font-bold text-navy">Van foodservice tot mobiliteit, van horeca tot transport</p>
+            </div>
+            
+            <div class="flex flex-wrap justify-center items-center gap-x-12 gap-y-6 opacity-60">
+                <div class="text-gray-400 font-bold text-lg">Bidfood Netherlands</div>
+                <div class="text-gray-400 font-bold text-lg">Groenendijk</div>
+                <div class="text-gray-400 font-bold text-lg">AutoBinck Group</div>
+                <div class="text-gray-400 font-bold text-lg">Terberg Business Mobility</div>
+                <div class="text-gray-400 font-bold text-lg">Abellio Group</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Waarom Interim Sectie -->
+    <section id="waarom" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-navy mb-6 text-center">Waarom interim?</h2>
+                <p class="text-lg text-gray-700 mb-10 text-center max-w-3xl mx-auto">Je hebt nu capaciteit nodig. Niet over 3 maanden. Je hebt een specifieke klus. Niet een eindeloos contract. Je hebt senior expertise. Niet nog een junior die moet leren.</p>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-white p-6 rounded-lg border-l-4 border-accent-taupe shadow-sm hover:shadow-md transition-all duration-300">
+                        <div class="flex items-start">
+                            <span class="text-3xl mr-3 mt-1">💡</span>
+                            <div>
+                                <h3 class="font-bold text-navy text-lg mb-2">Direct beschikbaar. Direct productief.</h3>
+                                <p class="text-gray-700">15 jaar ervaring bij Bidfood, AutoBinck, Terberg. Ik weet hoe het werkt. Geen inwerkperiode. Week 1: persberichten versturen.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg border-l-4 border-accent-taupe shadow-sm hover:shadow-md transition-all duration-300">
+                        <div class="flex items-start">
+                            <span class="text-3xl mr-3 mt-1">⚡</span>
+                            <div>
+                                <h3 class="font-bold text-navy text-lg mb-2">Projectmatig werken</h3>
+                                <p class="text-gray-700">Specifieke klus. Specifieke periode. Duidelijke opdracht. Als het af is, is het af.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg border-l-4 border-accent-taupe shadow-sm hover:shadow-md transition-all duration-300">
+                        <div class="flex items-start">
+                            <span class="text-3xl mr-3 mt-1">🎯</span>
+                            <div>
+                                <h3 class="font-bold text-navy text-lg mb-2">Objectieve blik</h3>
+                                <p class="text-gray-700">Ik zie wat niet werkt. En zeg het. Geen interne politiek. Geen heilige huisjes.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg border-l-4 border-accent-taupe shadow-sm hover:shadow-md transition-all duration-300">
+                        <div class="flex items-start">
+                            <span class="text-3xl mr-3 mt-1">🔧</span>
+                            <div>
+                                <h3 class="font-bold text-navy text-lg mb-2">Van plan naar uitvoering</h3>
+                                <p class="text-gray-700">Bureaus leveren strategieën. Ik lever nieuwsbrieven, campagnes en persberichten. Die écht verstuurd worden.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wanneer Bel Je Mij Sectie -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-navy mb-6 text-center">Herken je dit?</h2>
+                <p class="text-lg text-gray-700 mb-10 text-center">Dan hebben we elkaar gevonden.</p>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-gradient-to-br from-gray-50 to-gray-100 p-6 rounded-xl border-2 border-accent-taupe">
+                        <div class="flex items-start">
+                            <span class="text-2xl mr-3 mt-1">📊</span>
+                            <div>
+                                <p class="text-gray-800 font-medium">Persbericht ligt 2 weken klaar. Niemand stuurt hem uit.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-br from-gray-50 to-gray-100 p-6 rounded-xl border-2 border-accent-taupe">
+                        <div class="flex items-start">
+                            <span class="text-2xl mr-3 mt-1">🚀</span>
+                            <div>
+                                <p class="text-gray-800 font-medium">Intranet staat vol verouderde informatie. Medewerkers weten niets.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-br from-gray-50 to-gray-100 p-6 rounded-xl border-2 border-accent-taupe">
+                        <div class="flex items-start">
+                            <span class="text-2xl mr-3 mt-1">🎯</span>
+                            <div>
+                                <p class="text-gray-800 font-medium">LinkedIn post van vorige maand heeft 12 views. Allemaal van collega's.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-br from-gray-50 to-gray-100 p-6 rounded-xl border-2 border-accent-taupe">
+                        <div class="flex items-start">
+                            <span class="text-2xl mr-3 mt-1">💬</span>
+                            <div>
+                                <p class="text-gray-800 font-medium">Nieuwsbrief gaat eens per kwartaal uit. Met typo's. Naar oude lijst.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-br from-gray-50 to-gray-100 p-6 rounded-xl border-2 border-accent-taupe">
+                        <div class="flex items-start">
+                            <span class="text-2xl mr-3 mt-1">📱</span>
+                            <div>
+                                <p class="text-gray-800 font-medium">Crisis op social media. Niemand weet wat te zeggen. CEO is boos.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-br from-gray-50 to-gray-100 p-6 rounded-xl border-2 border-accent-taupe">
+                        <div class="flex items-start">
+                            <span class="text-2xl mr-3 mt-1">🎪</span>
+                            <div>
+                                <p class="text-gray-800 font-medium">Event volgende maand. Niemand doet de communicatie. Nog steeds niet.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mijn Aanpak Sectie -->
+    <section id="aanpak" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-4xl mx-auto mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-navy mb-6">Hoe ik werk</h2>
+                <p class="text-lg text-gray-700 font-bold">Geen strategienota van 47 pagina's. Wel drie dingen die werken.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-accent-taupe hover:shadow-2xl transition-all duration-300 fade-in">
+                    <div class="w-16 h-16 bg-accent-taupe bg-opacity-10 rounded-full flex items-center justify-center mb-4">
+                        <span class="text-3xl">👂</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-navy mb-3">Week 1: Overnemen</h3>
+                    <p class="text-gray-700 leading-relaxed">Mailboxen doorlopen. Team spreken. Persbericht versturen. Nieuwsbrief uitsturen. Prioriteiten bepalen.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-accent-taupe hover:shadow-2xl transition-all duration-300 fade-in">
+                    <div class="w-16 h-16 bg-accent-taupe bg-opacity-10 rounded-full flex items-center justify-center mb-4">
+                        <span class="text-3xl">⚡</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-navy mb-3">Week 2-8: Opruimen</h3>
+                    <p class="text-gray-700 leading-relaxed">Contentkalender maken. Social media structuur opzetten. Interne communicatie fixen. Perslijst updaten. Event voorbereiden.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-accent-taupe hover:shadow-2xl transition-all duration-300 fade-in">
+                    <div class="w-16 h-16 bg-accent-taupe bg-opacity-10 rounded-full flex items-center justify-center mb-4">
+                        <span class="text-3xl">📈</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-navy mb-3">Daarna: Bouwen</h3>
+                    <p class="text-gray-700 leading-relaxed">Nieuwe processen. Team trainen. Werkwijzes documenteren. Dan kan je team het zelf.</p>
+                </div>
+            </div>
+
+            <div class="mt-12 max-w-3xl mx-auto bg-navy text-white p-8 rounded-xl">
+                <p class="text-xl font-bold mb-3">De waarheid over marketing</p>
+                <p class="text-gray-300 leading-relaxed">Marketing is niet complex. Het is simpel. Maar simpel is moeilijk. Want simpel betekent keuzes maken. En keuzes betekent dingen niet doen. Daar help ik bij.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wat Ik Doe Sectie -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-navy mb-8 text-center">Wat ik doe</h2>
+                <p class="text-lg text-gray-700 mb-12 text-center max-w-3xl mx-auto">Van PR tot campagnes. Van strategie tot social. Alles wat nodig is.</p>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-gradient-to-br from-gray-50 to-white p-8 rounded-xl border-l-4 border-accent-taupe shadow-sm">
+                        <h3 class="text-xl font-bold text-navy mb-4">💬 Communicatie & PR</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>✓ Interne en externe communicatiestrategieën</li>
+                            <li>✓ Persberichten en media-relaties</li>
+                            <li>✓ Crisismanagement en reputatiemanagement</li>
+                            <li>✓ Employer branding</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-gray-50 to-white p-8 rounded-xl border-l-4 border-accent-taupe shadow-sm">
+                        <h3 class="text-xl font-bold text-navy mb-4">📊 Marketing Strategie & Planning</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>✓ Marketingstrategie en jaarplannen</li>
+                            <li>✓ Budgettering en ROI-tracking</li>
+                            <li>✓ Go-to-market strategieën</li>
+                            <li>✓ Merkpositionering en propositieontwikkeling</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-gray-50 to-white p-8 rounded-xl border-l-4 border-accent-taupe shadow-sm">
+                        <h3 class="text-xl font-bold text-navy mb-4">✍️ Content & Social Media</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>✓ Content strategie en contentkalenders</li>
+                            <li>✓ Social media strategie (LinkedIn, Instagram, etc.)</li>
+                            <li>✓ Copywriting voor diverse kanalen</li>
+                            <li>✓ E-mailmarketing en nieuwsbrieven</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-gray-50 to-white p-8 rounded-xl border-l-4 border-accent-taupe shadow-sm">
+                        <h3 class="text-xl font-bold text-navy mb-4">🎯 Campagnes & Events</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>✓ Campagneontwikkeling en -uitvoering</li>
+                            <li>✓ Event management en communicatie</li>
+                            <li>✓ Productlanceringen</li>
+                            <li>✓ B2B en B2C marketing</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ervaring Details Sectie -->
+    <section id="ervaring" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-navy mb-6 text-center">Niet mijn eerste rodeo</h2>
+                <p class="text-lg text-gray-700 mb-10 text-center">15 jaar. Van foodservice tot transport. Van corporate tot scale-up.</p>
+                
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-accent-taupe">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-bold text-navy text-lg">Marketing & Communicatie Manager a.i.</h3>
+                            <span class="text-sm text-gray-500">4+ jaar</span>
+                        </div>
+                        <p class="text-accent-taupe font-semibold mb-2">Bidfood Netherlands, Groenendijk Bedrijfskleding</p>
+                        <p class="text-gray-700">Volledige marketing & communicatie tijdens transitie. Van strategie tot uitvoering.</p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-accent-taupe">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-bold text-navy text-lg">Marketing Communications Manager</h3>
+                            <span class="text-sm text-gray-500">3 jaar</span>
+                        </div>
+                        <p class="text-accent-taupe font-semibold mb-2">AutoBinck Group</p>
+                        <p class="text-gray-700">3 jaar. Automotive. Van merkstrategie tot leadgeneratie.</p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-accent-taupe">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-bold text-navy text-lg">Marketing & Communication</h3>
+                            <span class="text-sm text-gray-500">7+ jaar</span>
+                        </div>
+                        <p class="text-accent-taupe font-semibold mb-2">Terberg Business Mobility (onderdeel Arval BNP Paribas)</p>
+                        <p class="text-gray-700">7 jaar. Zakelijke mobiliteit. Van 0 naar volwassen marketingfunctie.</p>
+                    </div>
+                </div>
+
+                <div class="mt-8 bg-accent-taupe bg-opacity-10 border-2 border-accent-taupe rounded-lg p-6">
+                    <h3 class="font-bold text-navy text-lg mb-3">Waarom dit relevant is</h3>
+                    <p class="text-gray-700 leading-relaxed">Ik heb het groeitraject doorgemaakt. Van junior naar senior. Van uitvoerder naar strateeg. Van medewerker naar interim. Ik weet waar je team zit. En waar je team naartoe moet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA Sectie -->
+    <section id="contact" class="py-24 bg-navy">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Laten we praten</h2>
+            <p class="text-lg text-gray-300 mb-10 max-w-2xl mx-auto">Geen verplichtingen. Geen urenoverzicht vooraf. Gewoon een normaal gesprek. Ik vertel wat ik kan doen. Je vertelt wat je nodig hebt. We kijken of het past.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="mailto:ilse@bubblecom.nl" class="btn btn-primary py-4 px-10 text-xl">E-mail: ilse@bubblecom.nl</a>
+                <a href="https://wa.me/31612345678?text=Hallo%20Ilse%2C%20ik%20wil%20graag%20een%20keer%20koffie%20drinken%20over%20marketing%20en%20communicatie." target="_blank" class="btn btn-outline py-4 px-10 text-xl text-white border-white hover:bg-white hover:text-navy">WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 py-8">
+        <div class="container mx-auto px-6 text-center text-gray-600">
+            <div class="flex justify-center mb-4">
+                <img src="images/bubblecom-logo-full.png" alt="Bubblecom - Marketing & Communicatie" class="h-14 w-auto">
+            </div>
+            <p>&copy; 2025 Bubblecom | Ilse Verkuil - Senior MarCom Manager a.i.</p>
+            <p class="text-sm mt-2">KvK: [nummer] | Utrecht, Nederland</p>
+            <p class="text-xs mt-4 max-w-2xl mx-auto text-gray-500 leading-relaxed">
+                <strong class="text-navy">Werkwijze:</strong> Bubblecom levert diensten als zelfstandige opdrachtnemer op freelance basis. Flexibel, resultaatgericht, en altijd gericht op meetbare impact.
+            </p>
+            <div class="mt-4 flex justify-center items-center space-x-4">
+                <a href="https://www.linkedin.com/in/ilseverkuil/" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-teal" aria-label="LinkedIn profiel Ilse Verkuil">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" clip-rule="evenodd"/></svg>
+                </a>
+                <a href="mailto:ilse@bubblecom.nl" class="text-gray-500 hover:text-teal" aria-label="E-mail naar Ilse Verkuil">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V8l8 5 8-5v10zm-8-7L4 6h16l-8 5z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/31612345678?text=Hallo%20Ilse%2C%20ik%20heb%20interesse%20in%20een%20koffiegesprek." 
+       id="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="WhatsApp contact"
+       title="Direct contact via WhatsApp">
+        <svg fill="currentColor" viewBox="0 0 24 24" style="width: 32px; height: 32px;">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Scroll Progress Bar
+            window.addEventListener('scroll', function() {
+                const scrollProgress = document.getElementById('scroll-progress');
+                const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const scrollPosition = window.scrollY;
+                const progress = (scrollPosition / scrollHeight) * 100;
+                scrollProgress.style.width = progress + '%';
+            });
+
+            // Mobile menu toggle
+            const menuBtn = document.getElementById('menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileMenuLinks = document.querySelectorAll('.mobile-menu-link');
+            
+            menuBtn.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+                menuBtn.classList.toggle('active');
+            });
+
+            // Close menu on link click
+            mobileMenuLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    mobileMenu.classList.add('hidden');
+                    menuBtn.classList.remove('active');
+                });
+            });
+
+            // Scroll Animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.fade-in, .slide-in-left, .slide-in-right').forEach(el => {
+                observer.observe(el);
+            });
+
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
